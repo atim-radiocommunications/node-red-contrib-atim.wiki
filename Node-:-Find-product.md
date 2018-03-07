@@ -10,4 +10,4 @@ The node uses AGATE **RestAPI** to find **Profile's name** of device into LoRaWA
 
 * [atim-agate-user][1] : Create or select an user access authorization for RestAPI Request
 
-[1]: wiki/Config-node-:-AGATE-user
+[1]: Config-node-:-AGATE-user
