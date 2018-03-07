@@ -8,7 +8,7 @@ The node uses AGATE **RestAPI** to find **Profile's name** of device into LoRaWA
 
 #### Configuration
 
-* [atim-agate-user](#atim-agate-user) : Create or select an user access authorization for RestAPI Request
+* [atim-agate-user][4] : Create or select an user access authorization for RestAPI Request
 
 ## atim-gateway-details ![AGATE only](http://b.repl.ca/v1/AGATE-only-blue.png)
 
@@ -26,7 +26,7 @@ The node uses AGATE **RestAPI** to find **Gateway's details** LoRaWAN Network Se
 
 #### Configuration
 
-* [atim-agate-user](#atimagateuser) : Create or select an user access authorization for RestAPI Request
+* [atim-agate-user][4] : Create or select an user access authorization for RestAPI Request
 
 ## atim-list-downlinks ![AGATE only](http://b.repl.ca/v1/AGATE-only-blue.png)
 
@@ -47,3 +47,11 @@ The node uses AGATE **RestAPI** to find **Gateway's details** LoRaWAN Network Se
 ## atim-custom-frames-collection
 
 ![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-custom-frames-collection.png)
+
+[1]:#atim-find-product
+[2]:#atim-gateway-details
+[3]:#atim-list-downlinks
+[4]:#atim-agate-user
+[5]:#atim-parser
+[6]:#atim-custom-product
+[7]:#atim-custom-frames-collection
