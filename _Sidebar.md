@@ -1,10 +1,8 @@
 * [Home][1]
-* Getting started
-   * Pre-requisites
-   * First step
-* Examples
-   * Basic Flow
-   * AGATE Flow
+* [Getting started][2]
+* [Examples][3]
+   * [Basic Flow][4]
+   * [AGATE Flow][5]
 * Nodes descriptions
    * [atim-find-product][21]
    * [atim-gateway-details][22]
@@ -14,7 +12,11 @@
    * [atim-custom-product][26]
    * [atim-custom-frames-collection][27]
 
-[1]:wiki/Nodes-descriptions
+[1]:wiki/Home
+[2]:wiki/Getting-started
+[3]:wiki/Examples
+[4]:wiki/Basic-Flow
+[5]:wiki/AGATE-Flow
 [21]:wiki/Node-:-Find-product
 [22]:wiki/Node-:-Gateway-Details
 [23]:wiki/Node-:-List-Downlinks
