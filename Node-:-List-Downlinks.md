@@ -10,7 +10,7 @@ This node provides list of pendings downlinks in FIFO stack of **AGATE** LoRaWAN
      * `frid` : String : Unique ID of downlink - _eg: 1519ABBCB3D34F28_
      * `txdata` : JSON Object {} :
         * `data` : String : _eg: 32030103019005_
-        * `port` (Optional) : Number : _eg: 42
+        * `port` (Optional) : Number : _eg: 42_
 
 The node uses AGATE **RestAPI** to find **Downlinks list** in LoRaWAN Network Server.
 
