@@ -5,3 +5,7 @@
 This node add attribute <code>product</code> as product's name to the current <code>msg.payload</code> send through **input**. 
 
 The node uses AGATE **RestAPI** to find **Profile's name** of device into LoRaWAN Network Server and applied it into `product` attribute
+
+#### Configuration
+
+* [atim-agate-user][4] : Create or select an user access authorization for RestAPI Request
