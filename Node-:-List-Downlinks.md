@@ -19,3 +19,9 @@ The node uses AGATE **RestAPI** to find **Downlinks list** in LoRaWAN Network Se
 * [atim-agate-user][1] : Create or select an user access authorization for RestAPI Request
 
 [1]: ./Config-node-:-AGATE-user
+
+#### Exemple
+
+```json
+{"downlinks":[{"datetime":"2018-03-07T15:15:08Z","devaddr":"00A435B5","frid":"1519AC38889A7370","txdata":{"data":"ABCD","port":12}}]}
+```
