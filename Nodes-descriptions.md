@@ -26,7 +26,7 @@ The node uses AGATE **RestAPI** to find **Gateway's details** LoRaWAN Network Se
 
 #### Configuration
 
-* [atim-agate-user](#atim-agate-user) : Create or select an user access authorization for RestAPI Request
+* [atim-agate-user](#atimagateuser) : Create or select an user access authorization for RestAPI Request
 
 ## atim-list-downlinks ![AGATE only](http://b.repl.ca/v1/AGATE-only-blue.png)
 
