@@ -20,7 +20,7 @@ The node uses AGATE **RestAPI** to find **Downlinks list** in LoRaWAN Network Se
 
 [1]: ./Config-node-:-AGATE-user
 
-#### Example `msg.payload`
+#### Output example : `msg.payload`
 
 ```json
 {
@@ -35,4 +35,22 @@ The node uses AGATE **RestAPI** to find **Downlinks list** in LoRaWAN Network Se
       }
    ]
 }
+```
+#### Flow example
+> Get list of pendings downlinks with refresh each 5 seconds
+
+* First, create **inject** node and set up : 
+    * JSON Payload with following content : `{}`
+    * Check _Inject once after 0.1 seconds, then_
+    * Repeat _Interval_
+    * every _5 seconds_
+* Create **atim-list-downlinks** node, wired with previous node and set up
+    * Auth :  _Add new atim-agate-user_ and press pencil icon
+    * Please fill forms with the same credentials than **AGATE** LoRaWAN Network server
+        * Default : Username is **admin** / Password is **admin**
+* Add the last node : **debug** and wired with previous node
+
+
+```json
+[{"id":"5ccfd824.f2cb68","type":"tab","label":"Flow 2","disabled":false,"info":""},{"id":"8d257e36.82502","type":"debug","z":"5ccfd824.f2cb68","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","x":730,"y":200,"wires":[]},{"id":"5630e050.0f59e","type":"atim-list-downlinks","z":"5ccfd824.f2cb68","user":"4827ca9d.d55f84","x":510,"y":200,"wires":[["8d257e36.82502"]]},{"id":"f5bceec1.2a199","type":"inject","z":"5ccfd824.f2cb68","name":"","topic":"","payload":"{}","payloadType":"json","repeat":"5","crontab":"","once":true,"onceDelay":0.1,"x":310,"y":200,"wires":[["5630e050.0f59e"]]},{"id":"4827ca9d.d55f84","type":"atim-agate-user","z":"","name":"ogate","password":"ogate"}]
 ```
