@@ -12,7 +12,7 @@
    * [atim-custom-product][26]
    * [atim-custom-frames-collection][27]
 
-[1]:wiki
+[1]:./
 [2]:wiki/Getting-started
 [3]:wiki/Examples
 [4]:wiki/Basic-Flow
