@@ -48,10 +48,10 @@ The node uses AGATE **RestAPI** to find **Gateway's details** LoRaWAN Network Se
 
 ![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-custom-frames-collection.png)
 
-[1]:#atim-find-product
-[2]:#atim-gateway-details
-[3]:#atim-list-downlinks
-[4]:#atim-agate-user
-[5]:#atim-parser
-[6]:#atim-custom-product
-[7]:#atim-custom-frames-collection
+[1]:#atim--find--product
+[2]:#atim--gateway--details
+[3]:#atim--list--downlinks
+[4]:#atim--agate--user
+[5]:#atim--parser
+[6]:#atim--custom--product
+[7]:#atim--custom--frames--collection
