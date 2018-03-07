@@ -12,15 +12,15 @@
    * [atim-custom-product][26]
    * [atim-custom-frames-collection][27]
 
-[1]:/
-[2]:wiki/Getting-started
-[3]:wiki/Examples
-[4]:wiki/Basic-Flow
-[5]:wiki/AGATE-Flow
-[21]:wiki/Node-:-Find-product
-[22]:wiki/Node-:-Gateway-Details
-[23]:wiki/Node-:-List-Downlinks
-[24]:wiki/Config-node-:-AGATE-user
-[25]:wiki/Node-:-Message-parser
-[26]:wiki/Config-node-:-Custom-product
-[27]:wiki/Config-node-:--Custom-frames-collection
+[1]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/
+[2]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/Getting-started
+[3]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/Examples
+[4]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/Basic-Flow
+[5]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/AGATE-Flow
+[21]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/Node-:-Find-product
+[22]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/Node-:-Gateway-Details
+[23]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/Node-:-List-Downlinks
+[24]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/Config-node-:-AGATE-user
+[25]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/Node-:-Message-parser
+[26]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/Config-node-:-Custom-product
+[27]:https://github.com/atim-radiocommunications/node-red-contrib-atim/wiki/Config-node-:--Custom-frames-collection
