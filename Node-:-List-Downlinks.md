@@ -1,6 +1,6 @@
 ## atim-list-downlinks ![AGATE only](http://b.repl.ca/v1/AGATE-only-blue.png)
 
-![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-list-downlinks.png)
+![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-list-downlinks/atim-list-downlinks.png)
 
 This node provides list of pendings downlinks in FIFO stack of **AGATE** LoRaWAN Network Server and send `msg.payload.downlinks` as _JSON Array[]_ through `output` :
 * `downlinks` : JSON Array [] :
@@ -38,6 +38,8 @@ The node uses AGATE **RestAPI** to find **Downlinks list** in LoRaWAN Network Se
 #### Flow example
 > Get list of pendings downlinks with refresh each 5 seconds
 
+![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-list-downlinks/flow_atim-list-downlinks.jpg)
+
 * First, create **inject** node and set up : 
     * JSON Payload with following content : `{}`
     * Check _Inject once after 0.1 seconds, then_
@@ -53,5 +55,3 @@ The node uses AGATE **RestAPI** to find **Downlinks list** in LoRaWAN Network Se
 ```json
 [{"id":"5ccfd824.f2cb68","type":"tab","label":"Flow 2","disabled":false,"info":""},{"id":"8d257e36.82502","type":"debug","z":"5ccfd824.f2cb68","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","x":730,"y":200,"wires":[]},{"id":"5630e050.0f59e","type":"atim-list-downlinks","z":"5ccfd824.f2cb68","user":"4827ca9d.d55f84","x":510,"y":200,"wires":[["8d257e36.82502"]]},{"id":"f5bceec1.2a199","type":"inject","z":"5ccfd824.f2cb68","name":"","topic":"","payload":"{}","payloadType":"json","repeat":"5","crontab":"","once":true,"onceDelay":0.1,"x":310,"y":200,"wires":[["5630e050.0f59e"]]},{"id":"4827ca9d.d55f84","type":"atim-agate-user","z":"","name":"ogate","password":"ogate"}]
 ```
-
-
