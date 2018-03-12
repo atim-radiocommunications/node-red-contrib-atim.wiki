@@ -81,9 +81,9 @@ The node uses AGATE **RestAPI** to find **Profile's name** of device into LoRaWA
 }
 ```
 #### Flow example
-> Add gateway details into current `msg.payload` from MQTT subscription
+> Add `product` attribute into current `msg.payload` from MQTT subscription
 
-![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-gateway-details/flow_atim-gateway-details.jpg)
+![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-find-product/flow_atim-find-product.jpg)
 
 * First, create **mqtt (input)** node and configure it with broker's informations and topic: 
 * Create **atim-find-product** node, wired with previous node and set up :
