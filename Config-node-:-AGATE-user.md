@@ -6,8 +6,8 @@ This **config** node is used by **[atim-find-product][1]**, **[atim-gateway-deta
 
 #### Configuration
 
-* Username : username of network server account (default: _admin_)
-* Password : password of network server account (default: _admin_)
+* **Username** : username of network server account (default: _admin_)
+* **Password** : password of network server account (default: _admin_)
 
 [1]: ./Node-:-Find-product
 [2]: ./Node-:-Gateway-Details
