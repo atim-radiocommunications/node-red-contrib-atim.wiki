@@ -2,7 +2,7 @@
 
 ![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-agate-users/atim-agate-user.png)
 
-This **config** node is used by [atim-find-product][1], [atim-gateway-details][2] and [atim-list-downlinks][3] nodes to authenticate request to restAPI of local network server through HTTP Digest Authentication method.
+This **config** node is used by **[atim-find-product][1]**, **[atim-gateway-details][2]** and **[atim-list-downlinks][3]** nodes to authenticate requests to restAPI of local network server through HTTP Digest Authentication method.
 
 #### Configuration
 
