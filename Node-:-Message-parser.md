@@ -2,7 +2,7 @@
 
 ![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-parser/atim-parser.png)
 
-This node add attribute `channels` as array of channel decoded / parsed from raw data message, to current input message. The decoder send `msg.payload.channels` as _JSON Object{}_ through `output` :
+This node add attribute `channels` as array of channel decoded / parsed from raw data message, to current input message. The decoder send `msg.payload.channels` as _JSON Object{}_ through `output`:
 * `channels` : JSON Object{} :
   * `"CHANNEL_NAME"` : JSON Object {} : 
      * `unit` : String : Channel's unit.
