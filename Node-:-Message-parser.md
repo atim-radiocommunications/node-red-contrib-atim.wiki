@@ -120,18 +120,13 @@ The node uses 2 detection modes either **Automatic** or **Manual**
 
 ![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-parser/flow_atim-parser_manu.jpg)
 
-* First, create **inject** node and set up : 
-    * JSON Payload with following content : `{}`
-    * Check _Inject once after 0.1 seconds, then_
-    * Repeat _Interval_
-    * every _5 seconds_
-* Create **atim-list-downlinks** node, wired with previous node and set up
-    * Auth :  _Add new atim-agate-user_ and press pencil icon
-    * Please fill forms with the same credentials than **AGATE** LoRaWAN Network server
-        * Default : Username is **admin** / Password is **admin**
+* First, create **mqtt (input)** node and configure it with broker's informations and topic 
+* Create **atim-parser** node, wired with previous node and set up :
+    * Detection : _Manual_
+    * Product : Select the right product you'll decode
 * Add the last node : **debug** and wired with previous node
-
+* Deploy !
 
 ```json
-[{"id":"5ccfd824.f2cb68","type":"tab","label":"atim-list-downlinks","disabled":false,"info":""},{"id":"8d257e36.82502","type":"debug","z":"5ccfd824.f2cb68","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","x":730,"y":200,"wires":[]},{"id":"5630e050.0f59e","type":"atim-list-downlinks","z":"5ccfd824.f2cb68","user":"4827ca9d.d55f84","x":510,"y":200,"wires":[["8d257e36.82502"]]},{"id":"f5bceec1.2a199","type":"inject","z":"5ccfd824.f2cb68","name":"","topic":"","payload":"{}","payloadType":"json","repeat":"5","crontab":"","once":true,"onceDelay":0.1,"x":310,"y":200,"wires":[["5630e050.0f59e"]]},{"id":"4827ca9d.d55f84","type":"atim-agate-user","z":"","name":"ogate","password":"ogate"}]
+[{"id":"bcd7da90.68db18","type":"tab","label":"atim-parser_manual","disabled":false,"info":""},{"id":"2e1e9dcc.949aa2","type":"mqtt in","z":"bcd7da90.68db18","name":"","topic":"out/#","qos":"2","broker":"d4c6dc9e.35d07","x":410,"y":160,"wires":[["f3bc52c1.28b55"]]},{"id":"f3bc52c1.28b55","type":"atim-parser","z":"bcd7da90.68db18","detection":"manual","product":"ACW/SF8-MR2","x":630,"y":160,"wires":[["960cf71e.43ed98"]]},{"id":"960cf71e.43ed98","type":"debug","z":"bcd7da90.68db18","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","x":850,"y":160,"wires":[]},{"id":"d4c6dc9e.35d07","type":"mqtt-broker","z":"","name":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"willTopic":"","willQos":"0","willPayload":"","birthTopic":"","birthQos":"0","birthPayload":""}]
 ```
