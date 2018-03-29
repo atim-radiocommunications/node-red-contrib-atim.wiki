@@ -91,7 +91,7 @@ The node uses AGATE **RestAPI** to find **Gateway's details** LoRaWAN Network Se
 
 ![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-gateway-details/flow_atim-gateway-details.jpg)
 
-* First, create **mqtt (input)** node and configure it with broker's informations and topic: 
+* First, create **mqtt (input)** node and configure it with broker's informations and topic 
 * Create **atim-gateway-details** node, wired with previous node and set up :
     * Auth : _Add new atim-agate-user_ and press pencil icon
     * Please fill forms with the same credentials than **AGATE** LoRaWAN Network server
