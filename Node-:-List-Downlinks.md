@@ -20,6 +20,8 @@ The node uses AGATE **RestAPI** to find **Downlinks list** in LoRaWAN Network Se
 
 [1]: ./Config-node-:-AGATE-user
 
+## Examples
+
 #### Output example : `msg.payload`
 ```json
 {
