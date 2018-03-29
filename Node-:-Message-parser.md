@@ -12,15 +12,31 @@ This node add attribute `channels` as array of channel decoded / parsed from raw
             * `raw_value` : String : Parsed data from Hex value without computing
             * `decoded_value` : Int: Decoded value
          * JSON Object{}
-         * ...
+         * ..
 
-The node uses AGATE **RestAPI** to find **Downlinks list** in LoRaWAN Network Server.
 
 #### Configuration
 
-* [atim-agate-user][1] : Create or select an user access authorization for RestAPI Request
+The node uses 2 detection modes either **Automatic** or **Manual**
 
-[1]: ./Config-node-:-AGATE-user
+* Detection : 
+    * Automatic 
+    * Manual 
+        * Product : Enforce specific decoder selecting a product in the list, or choose _Custom_ field to make your own device :
+             * TH1
+             * TM2D
+             * ...
+             * Custom :
+                 * Custom : [atim-custom-product][1] : Create or select your own made custom product 
+ 
+[1]: ./Config-node-:-Custom-product
+
+#### Minimum required input values
+
+* `msg.payload`: JSON Object {} :
+   * `product`: String : This field is required if **Automatic mode** is selected
+   * `data`: String
+       * _e.g : "4300BAFC7856"_
 
 #### Output example : `msg.payload`
 ```json
