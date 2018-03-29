@@ -18,6 +18,8 @@ The node uses AGATE **RestAPI** to find **Profile's name** of device into LoRaWA
 
 [1]: ./Config-node-:-AGATE-user
 
+## Examples
+
 #### Input example : `msg.payload`
 > From MQTT subscription to AGATE Connector
 
