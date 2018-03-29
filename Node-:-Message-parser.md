@@ -90,7 +90,7 @@ The node uses 2 detection modes either **Automatic** or **Manual**
 
 ### Manuel detection
 
-#### Output example : `msg.payload`
+#### Input example : `msg.payload`
 ```json
 {
     "all_gw": [{
