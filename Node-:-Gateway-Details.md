@@ -24,6 +24,8 @@ The node uses AGATE **RestAPI** to find **Gateway's details** LoRaWAN Network Se
 
 [1]: ./Config-node-:-AGATE-user
 
+## Examples
+
 #### Input example : `msg.payload`
 > From MQTT subscription to AGATE Connector
 
