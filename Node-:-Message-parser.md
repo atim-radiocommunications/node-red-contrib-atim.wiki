@@ -85,7 +85,7 @@ The node uses 2 detection modes either **Automatic** or **Manual**
 
 
 ```json
-[{"id":"5ccfd824.f2cb68","type":"tab","label":"atim-parser_auto","disabled":false,"info":""},{"id":"3c4e33ff.ccd62c","type":"mqttin","z":"5ccfd824.f2cb68","name":"","topic":"out/#","qos":"2","broker":"d4c6dc9e.35d07","x":290,"y":160,"wires":[["ef25bd4a.b056b"]]},{"id":"b001d64a.a24c68","type":"atim-parser","z":"5ccfd824.f2cb68","detection":"auto","x":770,"y":160,"wires":[["31991716.ff0438"]]},{"id":"ef25bd4a.b056b","type":"atim-find-product","z":"5ccfd824.f2cb68","x":530,"y":160,"wires":[["b001d64a.a24c68"]]},{"id":"31991716.ff0438","type":"debug","z":"5ccfd824.f2cb68","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","x":990,"y":160,"wires":[]}]
+[{"id":"64083e02.29d68","type":"mqtt in","z":"572f9705.921c98","name":"","topic":"out/#","qos":"2","broker":"d4c6dc9e.35d07","x":290,"y":160,"wires":[["193e19af.51a186"]]},{"id":"ca39ff30.5c447","type":"atim-parser","z":"572f9705.921c98","detection":"auto","x":770,"y":160,"wires":[["84d77069.e38ec"]]},{"id":"193e19af.51a186","type":"atim-find-product","z":"572f9705.921c98","x":530,"y":160,"wires":[["ca39ff30.5c447"]]},{"id":"84d77069.e38ec","type":"debug","z":"572f9705.921c98","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","x":990,"y":160,"wires":[]},{"id":"d4c6dc9e.35d07","type":"mqtt-broker","z":"","name":"","broker":"127.0.0.1","port":"1883","clientid":"","usetls":false,"compatmode":true,"keepalive":"60","cleansession":true,"willTopic":"","willQos":"0","willPayload":"","birthTopic":"","birthQos":"0","birthPayload":""}]
 ```
 
 ### Manuel detection
