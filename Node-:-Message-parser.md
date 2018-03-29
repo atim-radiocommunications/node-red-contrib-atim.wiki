@@ -15,7 +15,7 @@ This node add attribute `channels` as array of channel decoded / parsed from raw
          * ..
 
 
-#### Configuration
+### Configuration
 
 The node uses 2 detection modes either **Automatic** or **Manual**
 
@@ -31,32 +31,94 @@ The node uses 2 detection modes either **Automatic** or **Manual**
  
 [1]: ./Config-node-:-Custom-product
 
-#### Minimum required input values
+### Minimum required input values
 
 * `msg.payload`: JSON Object {} :
    * `product`: String : This field is required if **Automatic mode** is selected
-   * `data`: String
+   * `data`: String : Hexadecimal raw data
        * _e.g : "4300BAFC7856"_
+
+## Examples
+
+### Automatic detection
+
+#### Input example : `msg.payload`
+```json
+{
+    "all_gw": [{
+        "lsnr": 11.8,
+        "mac": "B827EBFFFEA4ABCD",
+        "rssi": -38
+    }],
+    "battery": 238,
+    "best_gw": {
+        "lsnr": 11.8,
+        "mac": "B827EBFFFEA4ABCD",
+        "rssi": -38
+    },
+    "codr": "4/5",
+    "data": "3201000000000734",
+    "datetime": "2018-03-08T09:32:39Z",
+    "datr": "SF12BW125",
+    "devaddr": "00A435B5",
+    "deveui": "70B3D59BA000602A",
+    "fcnt": 3428,
+    "freq": 868.3,
+    "port": 5,
+    "product": "AST/LW8-TEMP-V2"
+}
+```
+#### Flow example
+> Get channels list of decoded raw data with automatic product detection
+
+![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-parser/flow_atim-parser_auto.jpg)
+
+* First, create **mqtt (input)** node and configure it with broker's informations and topic 
+* Create **atim-find-product** node, wired with previous node and set up :
+    * Auth : _Add new atim-agate-user_ and press pencil icon
+    * Please fill forms with the same credentials than **AGATE** LoRaWAN Network server
+        * Default : Username is **admin** / Password is **admin**
+* Create **atim-parser** node, wired with previous node and set up :
+    * Detection : _Automatic_
+* Add the last node : **debug** and wired with previous node
+* Deploy !
+
+
+```json
+[{"id":"5ccfd824.f2cb68","type":"tab","label":"atim-parser_auto","disabled":false,"info":""},{"id":"3c4e33ff.ccd62c","type":"mqttin","z":"5ccfd824.f2cb68","name":"","topic":"out/#","qos":"2","broker":"d4c6dc9e.35d07","x":290,"y":160,"wires":[["ef25bd4a.b056b"]]},{"id":"b001d64a.a24c68","type":"atim-parser","z":"5ccfd824.f2cb68","detection":"auto","x":770,"y":160,"wires":[["31991716.ff0438"]]},{"id":"ef25bd4a.b056b","type":"atim-find-product","z":"5ccfd824.f2cb68","x":530,"y":160,"wires":[["b001d64a.a24c68"]]},{"id":"31991716.ff0438","type":"debug","z":"5ccfd824.f2cb68","name":"","active":true,"tosidebar":true,"console":false,"tostatus":false,"complete":"false","x":990,"y":160,"wires":[]}]
+```
+
+### Manuel detection
 
 #### Output example : `msg.payload`
 ```json
 {
-   "downlinks":[
-      {"datetime":"2018-03-07T15:15:08Z",
-       "devaddr":"00A435B5",
-       "frid":"1519AC38889A7370",
-       "txdata":{
-           "data":"ABCD",
-           "port":12
-        }
-      }
-   ]
+    "all_gw": [{
+        "lsnr": 11.8,
+        "mac": "B827EBFFFEA4ABCD",
+        "rssi": -38
+    }],
+    "battery": 238,
+    "best_gw": {
+        "lsnr": 11.8,
+        "mac": "B827EBFFFEA4ABCD",
+        "rssi": -38
+    },
+    "codr": "4/5",
+    "data": "3201000000000734",
+    "datetime": "2018-03-08T09:32:39Z",
+    "datr": "SF12BW125",
+    "devaddr": "00A435B5",
+    "deveui": "70B3D59BA000602A",
+    "fcnt": 3428,
+    "freq": 868.3,
+    "port": 5
 }
 ```
 #### Flow example
-> Get list of pendings downlinks with refresh each 5 seconds
+> Get channels list of decoded raw data with manual product detection
 
-![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-list-downlinks/flow_atim-list-downlinks.jpg)
+![](https://github.com/atim-radiocommunications/node-red-contrib-atim/blob/master/docs/images/nodes/atim-parser/flow_atim-parser_manu.jpg)
 
 * First, create **inject** node and set up : 
     * JSON Payload with following content : `{}`
